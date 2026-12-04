@@ -75,6 +75,8 @@ async def connect_to_mongo():
         database.db = database.client[MONGO_DB_NAME]
         database.is_mock = False
         print("[DATABASE] Connected to MongoDB Atlas successfully.")
+        # Idempotent: only creates the admin/demo users if they don't exist yet.
+        await _seed_initial_data(database.db)
     except Exception as exc:
         print(f"[DATABASE] Remote MongoDB connection failed: {exc}")
         print("[DATABASE] Falling back to in-memory MongoDB (mongomock-motor)...")
