@@ -21,7 +21,7 @@ export default function AdminSettings() {
           <p className="text-sm text-neutral-500">
             Model, chunk size, and retrieval settings are configured server-side in
             <code className="mx-1 rounded bg-white/5 px-1.5 py-0.5">backend/config.py</code>
-            (currently <code className="rounded bg-white/5 px-1.5 py-0.5">gemini-2.5-flash</code>,
+            (currently <code className="rounded bg-white/5 px-1.5 py-0.5">gemini-3.5-flash-lite</code>,
             top-k 3). Editing them from here isn't wired up — that config file is intentionally
             left to the backend team.
           </p>
