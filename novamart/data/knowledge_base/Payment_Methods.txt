@@ -1,0 +1,12 @@
+Payment Methods
+
+Supported:
+- UPI
+- Credit Cards
+- Debit Cards
+- Net Banking
+- Digital Wallets
+- EMI (selected banks)
+- Cash on Delivery (selected products and locations)
+
+Payments are processed through secure encrypted gateways.

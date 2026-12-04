@@ -1,0 +1,23 @@
+# --- existing (RAG stack) ---
+fastapi
+uvicorn[standard]
+python-dotenv
+chromadb
+sentence-transformers
+langchain-text-splitters
+google-genai
+pydantic
+
+# --- new (auth / db / platform) ---
+motor
+python-jose[cryptography]
+passlib[bcrypt]
+# passlib 1.7.4 breaks on bcrypt>=4.1 (bcrypt removed the __about__ attribute
+# passlib uses to detect its version) -> pin to a known-good release.
+bcrypt==4.0.1
+python-multipart
+email-validator
+
+# --- new (knowledge base document uploads: PDF / DOCX support) ---
+pypdf
+python-docx

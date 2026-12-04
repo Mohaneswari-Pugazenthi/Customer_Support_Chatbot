@@ -1,0 +1,29 @@
+
+# Python
+venv/
+venv*/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / frontend
+node_modules/
+**/node_modules/
+novamart/frontend/dist/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Generated at runtime
+novamart/chroma_db/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

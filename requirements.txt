@@ -1,0 +1,22 @@
+# --- Existing: RAG stack ---
+fastapi
+uvicorn[standard]
+python-dotenv
+chromadb
+sentence-transformers
+langchain-text-splitters
+google-genai
+pydantic
+
+# --- Authentication / Database / Platform ---
+motor
+mongomock-motor
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+python-multipart
+email-validator
+
+# --- Knowledge Base: PDF / DOCX uploads ---
+pypdf
+python-docx

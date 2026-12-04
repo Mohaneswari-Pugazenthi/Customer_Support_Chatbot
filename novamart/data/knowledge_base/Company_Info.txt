@@ -1,0 +1,22 @@
+NovaMart Company Information
+
+Company Name: NovaMart
+Industry: E-commerce (Electronics & Home Appliances)
+Headquarters: Bengaluru, Karnataka, India
+
+NovaMart is an online retailer offering smartphones, laptops, televisions, home appliances, wearables, accessories, and kitchen electronics across India.
+
+Customer Support Hours:
+Monday–Sunday: 8:00 AM – 10:00 PM IST
+
+Support Channels:
+- Live Chat
+- Email: support@novamart.example
+- Phone: +91-1800-000-0000
+
+Service Areas:
+- Pan-India delivery
+- International shipping is currently unavailable.
+
+Mission:
+To provide reliable products, transparent policies, and fast customer support.

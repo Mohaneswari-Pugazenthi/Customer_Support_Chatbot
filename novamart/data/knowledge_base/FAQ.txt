@@ -1,0 +1,19 @@
+Frequently Asked Questions
+
+Q: How do I place an order?
+A: Add products to your cart, proceed to checkout, choose a payment method, and confirm your order.
+
+Q: Can I cancel my order?
+A: Orders may be cancelled before shipment. After shipment, you must request a return.
+
+Q: How long does delivery take?
+A: Standard delivery usually takes 3–7 business days.
+
+Q: Can I track my order?
+A: Yes. Tracking is available under 'My Orders'.
+
+Q: What payment methods do you accept?
+A: UPI, Credit Card, Debit Card, Net Banking, Wallets, EMI, and Cash on Delivery (eligible orders).
+
+Q: How do I contact support?
+A: Contact us through live chat, email, or phone during support hours.

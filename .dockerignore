@@ -1,0 +1,7 @@
+venv*/
+**/node_modules/
+**/__pycache__/
+novamart/frontend/
+novamart/chroma_db/
+**/.env
+.git/
